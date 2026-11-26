@@ -1165,7 +1165,7 @@ body.fonte-pequena .placa-header {
   margin: 0 auto;
   margin-bottom: 100px;
   background-color: #6ad5ffdb;
-  width: 850px;
+  width: 650px;
   height: 850px;
   border-radius: 10px;
   display: flex;
@@ -1175,6 +1175,6 @@ body.fonte-pequena .placa-header {
 
 .nos img{
   height: 800px;
-  width: 800px;
+  width: 600px;
   border-radius: 10px;
 }
